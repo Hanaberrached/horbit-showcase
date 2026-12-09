@@ -12,6 +12,21 @@ Horbit aide à savoir quand une prochaine image satellite peut couvrir un lieu e
 
 [Essayer Horbit](https://horbit.hanaberrached.com/) · [Explorer l’API](https://horbit.hanaberrached.com/api) · [Mon portfolio](https://hanaberrached.com/)
 
+## Aperçu en images
+
+### Globe et prochains passages
+
+<img src="https://github.com/user-attachments/assets/18284e8f-1987-4578-82e8-eb21bcf2b494" width="100%" alt="Horbit — globe 3D, trajectoires et prochains passages au-dessus de Paris">
+
+### Analyse du ciel et suivi radio
+
+<p>
+  <img src="https://github.com/user-attachments/assets/da27fff0-1664-47a9-bfd8-a86458d5babb" width="49%" alt="Horbit — estimation de l’attente d’une image claire">
+  <img src="https://github.com/user-attachments/assets/415d3c3f-b3b1-427e-bca5-6cec1fbe1126" width="49%" alt="Horbit — catalogue satellite et statuts radio SatNOGS">
+</p>
+
+<sub>Captures de la démonstration publique du 9 décembre 2026.</sub>
+
 ## Fonctionnalités
 
 - **Globe interactif.** Choisir un point sur Terre, rechercher une ville ou saisir des coordonnées GPS, puis visualiser les trajectoires, les traces au sol et les bandes de couverture des satellites.
